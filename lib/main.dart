@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'login_page.dart'; // Ensure this matches your filename exactly (lowercase is standard)
-// import 'register_page.dart';
+
 
 void main() {
   runApp(const MyApp());
